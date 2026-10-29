@@ -1,0 +1,4 @@
+.build/
+.swiftpm/
+BMAHS-Agent.xcodeproj/xcuserdata/
+*.xcuserstate

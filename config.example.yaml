@@ -1,0 +1,24 @@
+# 多份模型按列表顺序调用；上一份失败时自动改用下一份。旧配置只有 llm 时会自动迁入 llms。
+llms:
+  - name: GLM5.3
+    base_url: https://open.bigmodel.cn/api/coding/paas/v4
+    api_key: 在此填入你的 API 密钥（此文件是模板，勿提交真实密钥）
+    model: GLM5.3
+    enabled: true
+  - name: 本地 Ollama
+    base_url: http://127.0.0.1:11434/v1
+    api_key: ollama
+    model: qwen2.5
+    enabled: false
+
+agent:
+  id: bmahs-ctl
+  want: "*"
+  enable_bonjour: true
+  auto_release: true
+
+app:
+  theme: night
+  voice_language: zh-CN
+  # 本地 Whisper：tiny / base / small / turbo
+  whisper_model: small

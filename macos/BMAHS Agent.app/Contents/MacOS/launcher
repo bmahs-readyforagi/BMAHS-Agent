@@ -1,0 +1,4 @@
+#!/bin/bash
+# BMAHS Agent 开发启动器：交给 launchd 独立运行，脱离调用方会话常驻。
+cd "/Users/heguangzhong/Documents/github/归档/BMAHS-Agent"
+exec ".venv/bin/python" -m bmahs app
