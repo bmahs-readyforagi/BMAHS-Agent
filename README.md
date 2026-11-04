@@ -13,7 +13,7 @@
 ```bash
 uv venv --python 3.12 .venv
 source .venv/bin/activate
-pip install -e ".[dev]"
+uv pip install -e ".[dev]"   # uv 创建的 venv 不带 pip，须用 uv pip 安装
 python3 -m bmahs app
 ```
 
