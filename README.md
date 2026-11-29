@@ -39,6 +39,10 @@ chmod +x packaging/macos/build.sh
 
 Android 客户端 **BMAHS-Agent App** 在 [`android/`](android/README.md)：Kotlin + Compose，协议 `bmahs/1.2`（JSON-RPC 2.0 控制通道，兼容 `bmahs/1.1` / `bmahs/1.0`）。`./gradlew :app:assembleDebug` 生成 APK。真机上对照桌面端踩过的问题见 [docs/android-known-issues.md](docs/android-known-issues.md)。
 
+Android 发布版 APK（release 签名，Git LFS 存储）在 [`android/dist/`](android/dist/)：
+
+- [`BMAHS-Agent-App-0.1.14-release.apk`](https://github.com/bmahs-readyforagi/BMAHS-Agent/raw/main/android/dist/BMAHS-Agent-App-0.1.14-release.apk) — 直接下载
+
 iOS 客户端同样名为 **BMAHS-Agent App**（**1.7**），在 [`ios/`](ios/README.md)：SwiftUI，协议 `bmahs/1.2`（JSON-RPC 2.0 控制通道，兼容 `bmahs/1.1` / `bmahs/1.0`），行为对齐 Android 1.13（含简洁模式点按/按住麦克风、日志可隐藏）。用 Xcode 打开 `ios/BMAHS-Agent.xcodeproj` 运行；`cd ios && swift test` 可测核心协议库。移动端暂不做画面镜像，但仍解析 `endpoints` 与 `ui` 相关 ops。
 
 在「设置」里可添加多份模型配置，并用上移/下移调整调用顺序；连接失败时按顺序尝试下一份。白天/黑夜外观也在设置中。默认模型为智谱 GLM：
